@@ -1,11 +1,30 @@
 {
- "kontanter": 900.3844766451208,
+ "kontanter": 878.1399018639479,
  "startkapital": 1000.0,
- "posisjoner": {},
+ "posisjoner": {
+  "PEPE-EUR": {
+   "mengde": 2063780.1807143313,
+   "snittpris": 3.5686e-06,
+   "maalvekt": 0.008200123730131974,
+   "apnet": "2026-12-17T05:43:06Z"
+  },
+  "ALGO-EUR": {
+   "mengde": 90.09713103716692,
+   "snittpris": 0.090971,
+   "maalvekt": 0.009125843726523744,
+   "apnet": "2026-12-17T05:43:21Z"
+  },
+  "SPK-EUR": {
+   "mengde": 513.8329547825979,
+   "snittpris": 0.012899,
+   "maalvekt": 0.007379672587314582,
+   "apnet": "2026-12-17T05:43:23Z"
+  }
+ },
  "dag": {
-  "dato": "2026-12-16",
+  "dato": "2026-12-17",
   "start_egenkapital": 900.3844766451208,
-  "handler": 0
+  "handler": 3
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
