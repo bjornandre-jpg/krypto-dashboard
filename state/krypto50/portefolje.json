@@ -1,11 +1,36 @@
 {
- "kontanter": 870.4661825996177,
+ "kontanter": 819.2578148747,
  "startkapital": 1000.0,
- "posisjoner": {},
+ "posisjoner": {
+  "HYPE-EUR": {
+   "mengde": 0.14183912708596502,
+   "snittpris": 61.46500000000001,
+   "maalvekt": 0.010040587562003314,
+   "apnet": "2026-12-17T18:22:33Z"
+  },
+  "ENA-EUR": {
+   "mengde": 120.59722606078877,
+   "snittpris": 0.110034,
+   "maalvekt": 0.015282676191572057,
+   "apnet": "2026-12-17T18:22:43Z"
+  },
+  "PEPE-EUR": {
+   "mengde": 4983677.791269072,
+   "snittpris": 3.6179e-06,
+   "maalvekt": 0.020765467211470257,
+   "apnet": "2026-12-17T18:22:44Z"
+  },
+  "USELESS-EUR": {
+   "mengde": 124.77538554916701,
+   "snittpris": 0.088655,
+   "maalvekt": 0.012739938946042355,
+   "apnet": "2026-12-17T18:22:45Z"
+  }
+ },
  "dag": {
   "dato": "2026-12-17",
   "start_egenkapital": 870.4661825996177,
-  "handler": 0
+  "handler": 4
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
