@@ -5,44 +5,44 @@
   "PEPE-EUR": {
    "mengde": 2063780.1807143313,
    "snittpris": 3.5686e-06,
-   "maalvekt": 0.01117368224161516,
+   "maalvekt": 0.008964821934968045,
    "apnet": "2026-12-17T05:43:06Z"
   },
   "ALGO-EUR": {
    "mengde": 90.09713103716692,
    "snittpris": 0.090971,
-   "maalvekt": 0.011520416156922631,
+   "maalvekt": 0.011305193517590998,
    "apnet": "2026-12-17T05:43:21Z"
   },
   "SPK-EUR": {
    "mengde": 513.8329547825979,
    "snittpris": 0.012899,
-   "maalvekt": 0.008041470089995891,
+   "maalvekt": 0.008463767203818154,
    "apnet": "2026-12-17T05:43:23Z"
   },
   "ENA-EUR": {
    "mengde": 62.41783130869165,
    "snittpris": 0.110042,
-   "maalvekt": 0.00783588720501887,
+   "maalvekt": 0.009673667605597704,
    "apnet": "2026-12-17T18:23:10Z"
   },
   "USELESS-EUR": {
    "mengde": 64.58502787565536,
    "snittpris": 0.088655,
-   "maalvekt": 0.00714783630365445,
+   "maalvekt": 0.008128174825860127,
    "apnet": "2026-12-17T18:23:12Z"
   },
   "STRK-EUR": {
    "mengde": 199.0315593840562,
    "snittpris": 0.039984,
-   "maalvekt": 0.009603309939279037,
+   "maalvekt": 0.008901741901378305,
    "apnet": "2026-12-17T18:23:34Z"
   }
  },
  "dag": {
-  "dato": "2026-12-17",
-  "start_egenkapital": 900.3844766451208,
-  "handler": 6
+  "dato": "2026-12-18",
+  "start_egenkapital": 900.5286704295852,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."

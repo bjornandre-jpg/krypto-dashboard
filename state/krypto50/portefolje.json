@@ -11,26 +11,26 @@
   "ENA-EUR": {
    "mengde": 120.59722606078877,
    "snittpris": 0.110034,
-   "maalvekt": 0.01567177441003774,
+   "maalvekt": 0.01936533521119541,
    "apnet": "2026-12-17T18:22:43Z"
   },
   "PEPE-EUR": {
    "mengde": 4983677.791269072,
    "snittpris": 3.6179e-06,
-   "maalvekt": 0.02234736448323032,
+   "maalvekt": 0.01792964386993609,
    "apnet": "2026-12-17T18:22:44Z"
   },
   "USELESS-EUR": {
    "mengde": 124.77538554916701,
    "snittpris": 0.088655,
-   "maalvekt": 0.0142956726073089,
+   "maalvekt": 0.016268349651720256,
    "apnet": "2026-12-17T18:22:45Z"
   }
  },
  "dag": {
-  "dato": "2026-12-17",
-  "start_egenkapital": 870.4661825996177,
-  "handler": 4
+  "dato": "2026-12-18",
+  "start_egenkapital": 869.4012047143766,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
