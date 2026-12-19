@@ -1,35 +1,35 @@
 {
- "kontanter": 800.0197408187116,
+ "kontanter": 763.2128363996716,
  "startkapital": 1000.0,
  "posisjoner": {
   "HYPE-EUR": {
    "mengde": 0.14183912708596502,
    "snittpris": 61.46500000000001,
-   "maalvekt": 0.010364285473184033,
+   "maalvekt": 0.009925470619287753,
    "apnet": "2026-12-17T18:22:33Z"
   },
   "ENA-EUR": {
    "mengde": 120.59722606078877,
    "snittpris": 0.110034,
-   "maalvekt": 0.018647486595932045,
+   "maalvekt": 0.01932496919806018,
    "apnet": "2026-12-17T18:22:43Z"
   },
   "PEPE-EUR": {
    "mengde": 4983677.791269072,
    "snittpris": 3.6179e-06,
-   "maalvekt": 0.01932992941469239,
+   "maalvekt": 0.0243141585433266,
    "apnet": "2026-12-17T18:22:44Z"
   },
   "USELESS-EUR": {
-   "mengde": 124.77538554916701,
-   "snittpris": 0.088655,
-   "maalvekt": 0.016840635948757163,
+   "mengde": 178.51111429571912,
+   "snittpris": 0.09308844839396477,
+   "maalvekt": 0.02111727932867626,
    "apnet": "2026-12-17T18:22:45Z"
   },
   "PUMP-EUR": {
    "mengde": 4383.598864864667,
    "snittpris": 0.0025535,
-   "maalvekt": 0.013258492008995015,
+   "maalvekt": 0.014204647330088886,
    "apnet": "2026-12-18T21:06:52Z"
   },
   "AAVE-EUR": {
@@ -37,12 +37,30 @@
    "snittpris": 90.399,
    "maalvekt": 0.009178482267152642,
    "apnet": "2026-12-19T06:08:31Z"
+  },
+  "WLD-EUR": {
+   "mengde": 35.564123411933366,
+   "snittpris": 0.24521999999999997,
+   "maalvekt": 0.009996572952474553,
+   "apnet": "2026-12-19T18:21:09Z"
+  },
+  "LTC-EUR": {
+   "mengde": 0.32464357139372096,
+   "snittpris": 40.394,
+   "maalvekt": 0.0150316554162866,
+   "apnet": "2026-12-19T18:21:13Z"
+  },
+  "ARK-EUR": {
+   "mengde": 78.0713290944019,
+   "snittpris": 0.11944,
+   "maalvekt": 0.010688690714317096,
+   "apnet": "2026-12-19T18:21:25Z"
   }
  },
  "dag": {
   "dato": "2026-12-19",
   "start_egenkapital": 871.6850387140872,
-  "handler": 1
+  "handler": 5
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
