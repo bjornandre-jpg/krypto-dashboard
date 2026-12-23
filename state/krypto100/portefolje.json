@@ -1,29 +1,29 @@
 {
- "kontanter": 826.9832670862214,
+ "kontanter": 819.3616339605721,
  "startkapital": 1000.0,
  "posisjoner": {
   "PEPE-EUR": {
    "mengde": 2063780.1807143313,
    "snittpris": 3.5686e-06,
-   "maalvekt": 0.008777847544586244,
+   "maalvekt": 0.009089219913550332,
    "apnet": "2026-12-17T05:43:06Z"
   },
   "ALGO-EUR": {
    "mengde": 90.09713103716692,
    "snittpris": 0.090971,
-   "maalvekt": 0.00999551892397245,
+   "maalvekt": 0.010042878854266461,
    "apnet": "2026-12-17T05:43:21Z"
   },
   "SPK-EUR": {
    "mengde": 513.8329547825979,
    "snittpris": 0.012899,
-   "maalvekt": 0.006993685078056808,
+   "maalvekt": 0.010264905939982477,
    "apnet": "2026-12-17T05:43:23Z"
   },
   "ENA-EUR": {
    "mengde": 62.41783130869165,
    "snittpris": 0.110042,
-   "maalvekt": 0.006413823232461818,
+   "maalvekt": 0.009232781526344668,
    "apnet": "2026-12-17T18:23:10Z"
   },
   "USELESS-EUR": {
@@ -35,19 +35,19 @@
   "STRK-EUR": {
    "mengde": 101.14531503707776,
    "snittpris": 0.039984,
-   "maalvekt": 0.009481374605565588,
+   "maalvekt": 0.010598774243912765,
    "apnet": "2026-12-17T18:23:34Z"
   },
   "PUMP-EUR": {
    "mengde": 2273.418198016906,
    "snittpris": 0.0025535,
-   "maalvekt": 0.006565466503162905,
+   "maalvekt": 0.010379484882263758,
    "apnet": "2026-12-18T21:07:17Z"
   },
   "LTC-EUR": {
    "mengde": 0.16776775504458236,
    "snittpris": 40.394,
-   "maalvekt": 0.006415937339742441,
+   "maalvekt": 0.007600298286679782,
    "apnet": "2026-12-19T18:21:36Z"
   },
   "SKY-EUR": {
@@ -59,13 +59,13 @@
   "HYPE-EUR": {
    "mengde": 0.08073279876987481,
    "snittpris": 62.838,
-   "maalvekt": 0.008386701774029079,
+   "maalvekt": 0.009742838973664469,
    "apnet": "2026-12-20T00:54:24Z"
   },
   "WLD-EUR": {
    "mengde": 22.83143887965982,
    "snittpris": 0.24342,
-   "maalvekt": 0.006155292075402712,
+   "maalvekt": 0.008683863195214062,
    "apnet": "2026-12-20T06:14:26Z"
   },
   "AERO-EUR": {
@@ -73,12 +73,18 @@
    "snittpris": 0.37685,
    "maalvekt": 0.005655272421150256,
    "apnet": "2026-12-21T02:01:38Z"
+  },
+  "ARK-EUR": {
+   "mengde": 64.3359485726936,
+   "snittpris": 0.11817,
+   "maalvekt": 0.008420385132665614,
+   "apnet": "2026-12-23T22:52:22Z"
   }
  },
  "dag": {
   "dato": "2026-12-23",
   "start_egenkapital": 902.2549825588155,
-  "handler": 0
+  "handler": 1
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
