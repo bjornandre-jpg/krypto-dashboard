@@ -5,37 +5,37 @@
   "PEPE-EUR": {
    "mengde": 2063780.1807143313,
    "snittpris": 3.5686e-06,
-   "maalvekt": 0.006185416178104156,
+   "maalvekt": 0.008777847544586244,
    "apnet": "2026-12-17T05:43:06Z"
   },
   "ALGO-EUR": {
    "mengde": 90.09713103716692,
    "snittpris": 0.090971,
-   "maalvekt": 0.008307250686834421,
+   "maalvekt": 0.00999551892397245,
    "apnet": "2026-12-17T05:43:21Z"
   },
   "SPK-EUR": {
    "mengde": 513.8329547825979,
    "snittpris": 0.012899,
-   "maalvekt": 0.005267521672573996,
+   "maalvekt": 0.006993685078056808,
    "apnet": "2026-12-17T05:43:23Z"
   },
   "ENA-EUR": {
    "mengde": 62.41783130869165,
    "snittpris": 0.110042,
-   "maalvekt": 0.005040938536227362,
+   "maalvekt": 0.006413823232461818,
    "apnet": "2026-12-17T18:23:10Z"
   },
   "USELESS-EUR": {
    "mengde": 64.58502787565536,
    "snittpris": 0.088655,
-   "maalvekt": 0.005458924030563606,
+   "maalvekt": 0.005710694514898607,
    "apnet": "2026-12-17T18:23:12Z"
   },
   "STRK-EUR": {
    "mengde": 101.14531503707776,
    "snittpris": 0.039984,
-   "maalvekt": 0.005779496962384559,
+   "maalvekt": 0.009481374605565588,
    "apnet": "2026-12-17T18:23:34Z"
   },
   "PUMP-EUR": {
@@ -47,7 +47,7 @@
   "LTC-EUR": {
    "mengde": 0.16776775504458236,
    "snittpris": 40.394,
-   "maalvekt": 0.004983992141470664,
+   "maalvekt": 0.006415937339742441,
    "apnet": "2026-12-19T18:21:36Z"
   },
   "SKY-EUR": {
@@ -59,7 +59,7 @@
   "HYPE-EUR": {
    "mengde": 0.08073279876987481,
    "snittpris": 62.838,
-   "maalvekt": 0.006449971858405995,
+   "maalvekt": 0.008386701774029079,
    "apnet": "2026-12-20T00:54:24Z"
   },
   "WLD-EUR": {
@@ -76,9 +76,9 @@
   }
  },
  "dag": {
-  "dato": "2026-12-22",
-  "start_egenkapital": 900.4676431108363,
-  "handler": 2
+  "dato": "2026-12-23",
+  "start_egenkapital": 902.2549825588155,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
