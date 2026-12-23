@@ -1,5 +1,5 @@
 {
- "kontanter": 93.88,
+ "kontanter": 88.45,
  "posisjoner": {
   "ADA-EUR": {
    "mengde": 26.200274,
@@ -18,13 +18,19 @@
    "snittpris": 708.7630639483183,
    "maalvekt": 0.034806113316001454,
    "apnet": "2026-10-05T00:37:21Z"
+  },
+  "LTC-EUR": {
+   "mengde": 0.13908527,
+   "snittpris": 39.04079849720961,
+   "maalvekt": 0.05283047039911735,
+   "apnet": "2026-12-23T05:56:43Z"
   }
  },
  "startkapital": 113.91,
  "dag": {
-  "dato": "2026-12-22",
-  "start_egenkapital": 102.8339426964,
-  "handler": 0
+  "dato": "2026-12-23",
+  "start_egenkapital": 102.86198543485,
+  "handler": 1
  },
  "opprettet": "2026-10-01T23:23:48Z",
  "apningsbalanse": {
