@@ -5,14 +5,14 @@
   "LTC-EUR": {
    "mengde": 1.2188910017293528,
    "snittpris": 40.06092197570987,
-   "maalvekt": 0.049685013877378226,
+   "maalvekt": 0.05420830504339661,
    "apnet": "2026-12-21T02:00:51Z"
   }
  },
  "dag": {
-  "dato": "2026-12-23",
-  "start_egenkapital": 949.8573412360245,
-  "handler": 1
+  "dato": "2026-12-24",
+  "start_egenkapital": 950.6611559212815,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
