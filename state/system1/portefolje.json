@@ -1,18 +1,18 @@
 {
- "kontanter": 902.6636660551831,
+ "kontanter": 895.0186044789942,
  "startkapital": 1000.0,
  "posisjoner": {
   "LTC-EUR": {
-   "mengde": 1.2188910017293528,
-   "snittpris": 40.06092197570987,
-   "maalvekt": 0.05420830504339661,
+   "mengde": 1.4106953459595473,
+   "snittpris": 40.01987133587783,
+   "maalvekt": 0.0589900552180481,
    "apnet": "2026-12-21T02:00:51Z"
   }
  },
  "dag": {
-  "dato": "2026-12-24",
-  "start_egenkapital": 950.6611559212815,
-  "handler": 0
+  "dato": "2026-12-25",
+  "start_egenkapital": 951.1255533929404,
+  "handler": 1
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
