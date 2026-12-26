@@ -1,17 +1,23 @@
 {
- "kontanter": 895.0186044789942,
+ "kontanter": 855.6586491716457,
  "startkapital": 1000.0,
  "posisjoner": {
   "LTC-EUR": {
    "mengde": 1.4106953459595473,
    "snittpris": 40.01987133587783,
-   "maalvekt": 0.0589900552180481,
+   "maalvekt": 0.05856589178917057,
    "apnet": "2026-12-21T02:00:51Z"
+  },
+  "CAKE-EUR": {
+   "mengde": 28.09413625694468,
+   "snittpris": 1.3975,
+   "maalvekt": 0.041435449904031606,
+   "apnet": "2026-12-26T05:45:21Z"
   }
  },
  "dag": {
-  "dato": "2026-12-25",
-  "start_egenkapital": 951.1255533929404,
+  "dato": "2026-12-26",
+  "start_egenkapital": 949.9101710856262,
   "handler": 1
  },
  "opprettet": "2026-09-30T22:37:08Z",
