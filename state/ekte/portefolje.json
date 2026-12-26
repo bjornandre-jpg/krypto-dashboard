@@ -22,14 +22,14 @@
   "LTC-EUR": {
    "mengde": 0.13908527,
    "snittpris": 39.04079849720961,
-   "maalvekt": 0.05896541753688868,
+   "maalvekt": 0.05856589178917057,
    "apnet": "2026-12-23T05:56:43Z"
   }
  },
  "startkapital": 113.91,
  "dag": {
-  "dato": "2026-12-25",
-  "start_egenkapital": 103.29328749445,
+  "dato": "2026-12-26",
+  "start_egenkapital": 103.27736331789,
   "handler": 0
  },
  "opprettet": "2026-10-01T23:23:48Z",
