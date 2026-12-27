@@ -5,49 +5,49 @@
   "HYPE-EUR": {
    "mengde": 0.23494497123653935,
    "snittpris": 61.67067340879793,
-   "maalvekt": 0.017837269027094687,
+   "maalvekt": 0.016826615882012237,
    "apnet": "2026-12-17T18:22:33Z"
   },
   "ENA-EUR": {
    "mengde": 136.94539224611344,
    "snittpris": 0.11335793610083851,
-   "maalvekt": 0.015145360277986289,
+   "maalvekt": 0.016391814786130873,
    "apnet": "2026-12-17T18:22:43Z"
   },
   "PEPE-EUR": {
    "mengde": 3392331.8635649076,
    "snittpris": 3.6179e-06,
-   "maalvekt": 0.015524652802737498,
+   "maalvekt": 0.01323490609262199,
    "apnet": "2026-12-17T18:22:44Z"
   },
   "USELESS-EUR": {
    "mengde": 153.17100493231055,
    "snittpris": 0.10356048727920912,
-   "maalvekt": 0.018681959222496602,
+   "maalvekt": 0.017989409503040687,
    "apnet": "2026-12-17T18:22:45Z"
   },
   "PUMP-EUR": {
    "mengde": 5180.8823489421775,
    "snittpris": 0.0025661534084859927,
-   "maalvekt": 0.01716356871387727,
+   "maalvekt": 0.018684152447401466,
    "apnet": "2026-12-18T21:06:52Z"
   },
   "AAVE-EUR": {
    "mengde": 0.08845738525223194,
    "snittpris": 90.399,
-   "maalvekt": 0.010406085583786613,
+   "maalvekt": 0.010759238296180716,
    "apnet": "2026-12-19T06:08:31Z"
   },
   "WLD-EUR": {
    "mengde": 63.101992435372495,
    "snittpris": 0.24289833855080345,
-   "maalvekt": 0.013744309857361234,
+   "maalvekt": 0.016398272125035272,
    "apnet": "2026-12-19T18:21:09Z"
   },
   "LTC-EUR": {
    "mengde": 0.32464357139372096,
    "snittpris": 40.394,
-   "maalvekt": 0.012328502132848139,
+   "maalvekt": 0.014181108152740332,
    "apnet": "2026-12-19T18:21:13Z"
   },
   "ARK-EUR": {
@@ -59,13 +59,13 @@
   "AERO-EUR": {
    "mengde": 40.69552312503485,
    "snittpris": 0.37964461234829616,
-   "maalvekt": 0.015527867267884968,
+   "maalvekt": 0.014622900431842915,
    "apnet": "2026-12-20T22:19:28Z"
   },
   "UNI-EUR": {
    "mengde": 2.064549490896412,
    "snittpris": 4.1288,
-   "maalvekt": 0.010987802828643842,
+   "maalvekt": 0.014042335347076596,
    "apnet": "2026-12-25T19:47:11Z"
   },
   "VET-EUR": {
@@ -77,14 +77,14 @@
   "TAO-EUR": {
    "mengde": 0.09338409175695513,
    "snittpris": 166.07,
-   "maalvekt": 0.02070687298981027,
+   "maalvekt": 0.02274928131784588,
    "apnet": "2026-12-26T18:01:39Z"
   }
  },
  "dag": {
-  "dato": "2026-12-26",
-  "start_egenkapital": 876.5895120717685,
-  "handler": 3
+  "dato": "2026-12-27",
+  "start_egenkapital": 875.6661206221796,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
