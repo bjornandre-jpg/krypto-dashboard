@@ -1,14 +1,14 @@
 {
- "tid": "2026-12-27T00:42:24Z",
+ "tid": "2026-12-27T07:08:57Z",
  "ok": true,
- "bokfort_egenkapital": 103.1006,
- "faktisk_egenkapital": 103.1006,
+ "bokfort_egenkapital": 103.1135,
+ "faktisk_egenkapital": 103.1135,
  "differanse_eur": 0.0,
  "linjer": [
   {
    "navn": "EUR",
-   "bokfort": 88.45,
-   "faktisk": 88.45,
+   "bokfort": 83.29,
+   "faktisk": 83.29,
    "differanse": 0.0,
    "differanse_eur": 0.0,
    "grense_eur": 1.0,
@@ -29,6 +29,16 @@
    "navn": "BNB-EUR",
    "bokfort": 0.00726618,
    "faktisk": 0.00726618,
+   "differanse": 0.0,
+   "differanse_eur": 0.0,
+   "grense_eur": 1.0,
+   "ok": true,
+   "merknad": ""
+  },
+  {
+   "navn": "CAKE-EUR",
+   "bokfort": 3.62175873,
+   "faktisk": 3.62175873,
    "differanse": 0.0,
    "differanse_eur": 0.0,
    "grense_eur": 1.0,
