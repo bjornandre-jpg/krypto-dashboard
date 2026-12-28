@@ -1,5 +1,5 @@
 {
- "kontanter": 83.29,
+ "kontanter": 77.0,
  "posisjoner": {
   "ADA-EUR": {
    "mengde": 26.200274,
@@ -22,20 +22,26 @@
   "LTC-EUR": {
    "mengde": 0.13908527,
    "snittpris": 39.04079849720961,
-   "maalvekt": 0.06361519224541548,
+   "maalvekt": 0.05288421689107329,
    "apnet": "2026-12-23T05:56:43Z"
   },
   "CAKE-EUR": {
    "mengde": 3.62175873,
    "snittpris": 1.4247221818665974,
-   "maalvekt": 0.05008117813513029,
+   "maalvekt": 0.05261771265519735,
    "apnet": "2026-12-27T00:42:29Z"
+  },
+  "UNI-EUR": {
+   "mengde": 1.5021562,
+   "snittpris": 4.187314208735421,
+   "maalvekt": 0.06121720978121882,
+   "apnet": "2026-12-28T06:18:39Z"
   }
  },
  "startkapital": 113.91,
  "dag": {
-  "dato": "2026-12-27",
-  "start_egenkapital": 103.10063704706,
+  "dato": "2026-12-28",
+  "start_egenkapital": 102.78446273982901,
   "handler": 1
  },
  "opprettet": "2026-10-01T23:23:48Z",
