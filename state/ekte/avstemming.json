@@ -1,14 +1,14 @@
 {
- "tid": "2026-12-28T06:18:34Z",
+ "tid": "2026-12-28T17:44:05Z",
  "ok": true,
- "bokfort_egenkapital": 102.7845,
- "faktisk_egenkapital": 102.7845,
+ "bokfort_egenkapital": 102.5048,
+ "faktisk_egenkapital": 102.5048,
  "differanse_eur": 0.0,
  "linjer": [
   {
    "navn": "EUR",
-   "bokfort": 83.29,
-   "faktisk": 83.29,
+   "bokfort": 77.0,
+   "faktisk": 77.0,
    "differanse": 0.0,
    "differanse_eur": 0.0,
    "grense_eur": 1.0,
@@ -59,6 +59,16 @@
    "navn": "SOL-EUR",
    "bokfort": 0.05185079,
    "faktisk": 0.05185079,
+   "differanse": 0.0,
+   "differanse_eur": 0.0,
+   "grense_eur": 1.0,
+   "ok": true,
+   "merknad": ""
+  },
+  {
+   "navn": "UNI-EUR",
+   "bokfort": 1.5021562,
+   "faktisk": 1.5021562,
    "differanse": 0.0,
    "differanse_eur": 0.0,
    "grense_eur": 1.0,
