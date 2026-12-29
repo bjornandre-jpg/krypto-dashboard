@@ -1,5 +1,5 @@
 {
- "kontanter": 762.0899305059737,
+ "kontanter": 753.6241978953059,
  "startkapital": 1000.0,
  "posisjoner": {
   "LTC-EUR": {
@@ -11,26 +11,26 @@
   "CAKE-EUR": {
    "mengde": 33.71875911512099,
    "snittpris": 1.4011197748441961,
-   "maalvekt": 0.05265705323490749,
+   "maalvekt": 0.04966917161721631,
    "apnet": "2026-12-26T05:45:21Z"
   },
   "UNI-EUR": {
-   "mengde": 13.075566472228626,
-   "snittpris": 4.1992576045027254,
-   "maalvekt": 0.05863655036092896,
+   "mengde": 15.024193082700567,
+   "snittpris": 4.216681712761955,
+   "maalvekt": 0.06866112562775853,
    "apnet": "2026-12-27T01:27:18Z"
   },
   "ETH-EUR": {
    "mengde": 0.022447056944628736,
    "snittpris": 1470.37,
-   "maalvekt": 0.034784174292673116,
+   "maalvekt": 0.03918805772692112,
    "apnet": "2026-12-28T00:59:01Z"
   }
  },
  "dag": {
-  "dato": "2026-12-28",
-  "start_egenkapital": 951.2429227244932,
-  "handler": 3
+  "dato": "2026-12-29",
+  "start_egenkapital": 948.571799242203,
+  "handler": 1
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
