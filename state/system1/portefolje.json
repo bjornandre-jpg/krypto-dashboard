@@ -11,26 +11,26 @@
   "CAKE-EUR": {
    "mengde": 33.71875911512099,
    "snittpris": 1.4011197748441961,
-   "maalvekt": 0.04966917161721631,
+   "maalvekt": 0.05324227041672167,
    "apnet": "2026-12-26T05:45:21Z"
   },
   "UNI-EUR": {
    "mengde": 15.024193082700567,
    "snittpris": 4.216681712761955,
-   "maalvekt": 0.06866112562775853,
+   "maalvekt": 0.06342558181972248,
    "apnet": "2026-12-27T01:27:18Z"
   },
   "ETH-EUR": {
    "mengde": 0.022447056944628736,
    "snittpris": 1470.37,
-   "maalvekt": 0.03918805772692112,
+   "maalvekt": 0.031738132091553094,
    "apnet": "2026-12-28T00:59:01Z"
   }
  },
  "dag": {
-  "dato": "2026-12-29",
-  "start_egenkapital": 948.571799242203,
-  "handler": 1
+  "dato": "2026-12-30",
+  "start_egenkapital": 947.0198115207337,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
