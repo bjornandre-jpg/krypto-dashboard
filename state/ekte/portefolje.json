@@ -28,20 +28,20 @@
   "CAKE-EUR": {
    "mengde": 3.62175873,
    "snittpris": 1.4247221818665974,
-   "maalvekt": 0.04966917161721631,
+   "maalvekt": 0.05707529940222892,
    "apnet": "2026-12-27T00:42:29Z"
   },
   "UNI-EUR": {
    "mengde": 1.5021562,
    "snittpris": 4.187314208735421,
-   "maalvekt": 0.06906112562775853,
+   "maalvekt": 0.060498610805229724,
    "apnet": "2026-12-28T06:18:39Z"
   }
  },
  "startkapital": 113.91,
  "dag": {
-  "dato": "2026-12-29",
-  "start_egenkapital": 102.909374974129,
+  "dato": "2026-12-30",
+  "start_egenkapital": 102.99337201047899,
   "handler": 0
  },
  "opprettet": "2026-10-01T23:23:48Z",
