@@ -1,5 +1,5 @@
 {
- "kontanter": 724.7774010736323,
+ "kontanter": 714.7916143170993,
  "startkapital": 1000.0,
  "posisjoner": {
   "PEPE-EUR": {
@@ -11,37 +11,37 @@
   "ALGO-EUR": {
    "mengde": 94.4079950672305,
    "snittpris": 0.10279611162253692,
-   "maalvekt": 0.011461410247809084,
+   "maalvekt": 0.006283356434651291,
    "apnet": "2026-12-17T05:43:21Z"
   },
   "SPK-EUR": {
    "mengde": 513.8329547825979,
    "snittpris": 0.012899,
-   "maalvekt": 0.0095134325838845,
+   "maalvekt": 0.008562769017417919,
    "apnet": "2026-12-17T05:43:23Z"
   },
   "ENA-EUR": {
    "mengde": 62.41783130869165,
    "snittpris": 0.110042,
-   "maalvekt": 0.010503475611514157,
+   "maalvekt": 0.01034102072645704,
    "apnet": "2026-12-17T18:23:10Z"
   },
   "USELESS-EUR": {
    "mengde": 64.58502787565536,
    "snittpris": 0.088655,
-   "maalvekt": 0.00914691108453299,
+   "maalvekt": 0.007674039817972685,
    "apnet": "2026-12-17T18:23:12Z"
   },
   "STRK-EUR": {
    "mengde": 101.14531503707776,
    "snittpris": 0.039984,
-   "maalvekt": 0.01091188104888161,
+   "maalvekt": 0.010691888840947482,
    "apnet": "2026-12-17T18:23:34Z"
   },
   "PUMP-EUR": {
    "mengde": 2273.418198016906,
    "snittpris": 0.0025535,
-   "maalvekt": 0.00871488449134051,
+   "maalvekt": 0.010326056331434626,
    "apnet": "2026-12-18T21:07:17Z"
   },
   "LTC-EUR": {
@@ -59,109 +59,91 @@
   "HYPE-EUR": {
    "mengde": 0.08073279876987481,
    "snittpris": 62.838,
-   "maalvekt": 0.007786860638984449,
+   "maalvekt": 0.010511021169073148,
    "apnet": "2026-12-20T00:54:24Z"
-  },
-  "WLD-EUR": {
-   "mengde": 22.83143887965982,
-   "snittpris": 0.24342,
-   "maalvekt": 0.010943407973218446,
-   "apnet": "2026-12-20T06:14:26Z"
   },
   "AERO-EUR": {
    "mengde": 13.55347590551717,
    "snittpris": 0.37685,
-   "maalvekt": 0.010079509331090513,
+   "maalvekt": 0.007948324171930343,
    "apnet": "2026-12-21T02:01:38Z"
   },
   "ARK-EUR": {
    "mengde": 64.3359485726936,
    "snittpris": 0.11817,
-   "maalvekt": 0.006956008071368503,
+   "maalvekt": 0.007331268947740035,
    "apnet": "2026-12-23T22:52:22Z"
   },
   "RAY-EUR": {
    "mengde": 4.2708929382722305,
    "snittpris": 1.2017,
-   "maalvekt": 0.00687866329367313,
+   "maalvekt": 0.006523787717726906,
    "apnet": "2026-12-24T23:27:46Z"
-  },
-  "VIRTUAL-EUR": {
-   "mengde": 17.600187623906997,
-   "snittpris": 0.30583,
-   "maalvekt": 0.004950661027430449,
-   "apnet": "2026-12-24T23:27:47Z"
   },
   "AAVE-EUR": {
    "mengde": 0.07350138277640869,
    "snittpris": 88.364,
-   "maalvekt": 0.005225756121959838,
+   "maalvekt": 0.007918523888146399,
    "apnet": "2026-12-25T19:47:38Z"
   },
   "VTHO-EUR": {
    "mengde": 14163.433803226806,
    "snittpris": 0.00036833,
-   "maalvekt": 0.007900755477754578,
+   "maalvekt": 0.008182789969371006,
    "apnet": "2026-12-25T19:47:47Z"
   },
   "CAKE-EUR": {
    "mengde": 3.763729612389116,
    "snittpris": 1.4105,
-   "maalvekt": 0.007631839893002157,
+   "maalvekt": 0.0053457546316796264,
    "apnet": "2026-12-25T23:55:46Z"
-  },
-  "TAO-EUR": {
-   "mengde": 0.04833391661097159,
-   "snittpris": 166.07,
-   "maalvekt": 0.009399347100772653,
-   "apnet": "2026-12-26T18:02:13Z"
   },
   "UNI-EUR": {
    "mengde": 1.5161796982657447,
    "snittpris": 4.1845,
-   "maalvekt": 0.010605263080564194,
+   "maalvekt": 0.008296601950543216,
    "apnet": "2026-12-27T01:27:57Z"
   },
   "SPX-EUR": {
    "mengde": 28.31078048458525,
    "snittpris": 0.25852,
-   "maalvekt": 0.007572845553226186,
+   "maalvekt": 0.00863231429377308,
    "apnet": "2026-12-27T20:38:50Z"
   },
   "PHA-EUR": {
    "mengde": 348.3323607611218,
    "snittpris": 0.026955000000000003,
-   "maalvekt": 0.010890029993671108,
+   "maalvekt": 0.0073757711443208935,
    "apnet": "2026-12-30T07:51:46Z"
   },
   "GRASS-EUR": {
    "mengde": 23.02112778905166,
    "snittpris": 0.31573,
-   "maalvekt": 0.008049308387854396,
+   "maalvekt": 0.0092445442430353,
    "apnet": "2026-12-30T07:51:53Z"
   },
   "TRX-EUR": {
    "mengde": 18.748234936610004,
    "snittpris": 0.26899,
-   "maalvekt": 0.005581603506088537,
+   "maalvekt": 0.005232319913482262,
    "apnet": "2026-12-30T07:52:24Z"
   },
   "ETH-EUR": {
    "mengde": 0.003535301352847218,
    "snittpris": 1479.05,
-   "maalvekt": 0.006993787249644527,
+   "maalvekt": 0.008214463873321538,
    "apnet": "2026-12-30T22:01:56Z"
   },
   "LDO-EUR": {
    "mengde": 28.875137203251196,
    "snittpris": 0.20814,
-   "maalvekt": 0.008332193683187385,
+   "maalvekt": 0.008977753969946253,
    "apnet": "2026-12-30T22:02:58Z"
   },
   "ZEN-EUR": {
    "mengde": 1.5100021476815249,
    "snittpris": 3.3967,
-   "maalvekt": 0.006659676621723401,
+   "maalvekt": 0.0069609114152325196,
    "apnet": "2026-12-30T22:03:07Z"
   },
   "ENJ-EUR": {
@@ -169,12 +151,36 @@
    "snittpris": 0.018857,
    "maalvekt": 0.005625096289438279,
    "apnet": "2026-12-31T02:36:38Z"
+  },
+  "HUMA-EUR": {
+   "mengde": 1080.6145432540604,
+   "snittpris": 0.005031,
+   "maalvekt": 0.0060551407005434545,
+   "apnet": "2027-01-01T23:32:56Z"
+  },
+  "FARTCOIN-EUR": {
+   "mengde": 142.47878054471877,
+   "snittpris": 0.063711,
+   "maalvekt": 0.010110292605326221,
+   "apnet": "2027-01-01T23:32:57Z"
+  },
+  "SUPER-EUR": {
+   "mengde": 61.81798876773057,
+   "snittpris": 0.093064,
+   "maalvekt": 0.006407604534356816,
+   "apnet": "2027-01-01T23:32:58Z"
+  },
+  "TLM-EUR": {
+   "mengde": 7559.681295047681,
+   "snittpris": 0.00071869,
+   "maalvekt": 0.00605123755349287,
+   "apnet": "2027-01-01T23:32:59Z"
   }
  },
  "dag": {
   "dato": "2027-01-01",
   "start_egenkapital": 905.6133431757585,
-  "handler": 0
+  "handler": 7
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
