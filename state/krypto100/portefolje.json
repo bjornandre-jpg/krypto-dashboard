@@ -172,9 +172,9 @@
   }
  },
  "dag": {
-  "dato": "2026-12-31",
-  "start_egenkapital": 912.278685401758,
-  "handler": 1
+  "dato": "2027-01-01",
+  "start_egenkapital": 905.6133431757585,
+  "handler": 0
  },
  "opprettet": "2026-09-30T22:37:08Z",
  "merknad": "Nullstilt 2026-10-01 ved overgang fra KuCoin/USDT til Bitvavo/EUR og etter at handelsfrekvensen ble rettet. Startkapital 1000 EUR. Tidligere historikk i state/arkiv/."
