@@ -1,8 +1,8 @@
 {
- "tid": "2027-01-01T08:13:04Z",
+ "tid": "2027-01-01T16:40:33Z",
  "ok": true,
- "bokfort_egenkapital": 103.4767,
- "faktisk_egenkapital": 103.4767,
+ "bokfort_egenkapital": 103.82,
+ "faktisk_egenkapital": 103.82,
  "differanse_eur": 0.0,
  "linjer": [
   {
