@@ -1,5 +1,5 @@
 {
- "kontanter": 77.0,
+ "kontanter": 71.49,
  "posisjoner": {
   "ADA-EUR": {
    "mengde": 26.200274,
@@ -28,21 +28,27 @@
   "CAKE-EUR": {
    "mengde": 3.62175873,
    "snittpris": 1.4247221818665974,
-   "maalvekt": 0.06037601695840261,
+   "maalvekt": 0.058929564715056115,
    "apnet": "2026-12-27T00:42:29Z"
   },
   "UNI-EUR": {
    "mengde": 1.5021562,
    "snittpris": 4.187314208735421,
-   "maalvekt": 0.07550867375003593,
+   "maalvekt": 0.07632171479793164,
    "apnet": "2026-12-28T06:18:39Z"
+  },
+  "ETH-EUR": {
+   "mengde": 0.00361093,
+   "snittpris": 1525.9226847377283,
+   "maalvekt": 0.05324077102303684,
+   "apnet": "2027-01-01T00:29:31Z"
   }
  },
  "startkapital": 113.91,
  "dag": {
-  "dato": "2026-12-31",
-  "start_egenkapital": 104.113208164423,
-  "handler": 0
+  "dato": "2027-01-01",
+  "start_egenkapital": 103.496452808952,
+  "handler": 1
  },
  "opprettet": "2026-10-01T23:23:48Z",
  "apningsbalanse": {
