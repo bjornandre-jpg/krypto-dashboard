@@ -28,27 +28,27 @@
   "CAKE-EUR": {
    "mengde": 3.62175873,
    "snittpris": 1.4247221818665974,
-   "maalvekt": 0.058929564715056115,
+   "maalvekt": 0.03478927880202649,
    "apnet": "2026-12-27T00:42:29Z"
   },
   "UNI-EUR": {
    "mengde": 1.5021562,
    "snittpris": 4.187314208735421,
-   "maalvekt": 0.07632171479793164,
+   "maalvekt": 0.07493913665989929,
    "apnet": "2026-12-28T06:18:39Z"
   },
   "ETH-EUR": {
    "mengde": 0.00361093,
    "snittpris": 1525.9226847377283,
-   "maalvekt": 0.05324077102303684,
+   "maalvekt": 0.04649048822928114,
    "apnet": "2027-01-01T00:29:31Z"
   }
  },
  "startkapital": 113.91,
  "dag": {
-  "dato": "2027-01-01",
-  "start_egenkapital": 103.496452808952,
-  "handler": 1
+  "dato": "2027-01-02",
+  "start_egenkapital": 102.246071395679,
+  "handler": 0
  },
  "opprettet": "2026-10-01T23:23:48Z",
  "apningsbalanse": {
